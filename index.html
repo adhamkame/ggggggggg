@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student QR Scanner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="taskbar">
+        <a href="index.html" class="active">QR Scanner</a>
+        <a href="generator.html">QR Generator</a>
+    </nav>
+
+    <main class="container">
+        <!-- Scanner View -->
+        <div id="scanner-view">
+            <h2>Scan Student QR</h2>
+            <div id="reader"></div>
+            
+            
+            <button id="btn-manual-scan" class="primary-btn mt-20">Scan Current Frame</button>
+            
+            
+            <div id="hidden-reader" class="hidden"></div>
+        </div>
+
+        <!-- Student Details View -->
+        <div id="details-view" class="hidden">
+            <h2>Student Details</h2>
+            <div class="card">
+                <div class="detail-row">
+                    <span class="label">Name:</span>
+                    <span id="display-name" class="value"></span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Student Phone:</span>
+                    <span id="display-s-phone" class="value"></span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Guardian Phone:</span>
+                    <span id="display-g-phone" class="value"></span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Grade Level:</span>
+                    <span id="display-grade" class="value"></span>
+                </div>
+                <div class="detail-row">
+                    <span class="label">Group:</span>
+                    <span id="display-group" class="value"></span>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button id="btn-paid" class="toggle-btn">Paid</button>
+                <button id="btn-attended" class="toggle-btn">Attended</button>
+            </div>
+
+            <button id="btn-scan-again" class="primary-btn mt-20">Scan Another Student</button>
+        </div>
+    </main>
+
+    <script src="https://unpkg.com/html5-qrcode" type="text/javascript"></script>
+    <script src="js/scanner.js"></script>
+</body>
+</html>
